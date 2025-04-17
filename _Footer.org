@@ -1,0 +1,7 @@
+* Setup Laravel project with Breeze authentication
+
+ Connect GitHub API (repos, branches, commits)
+
+ Implement dynamic select boxes for repo → branch → commits
+
+ Setup basic UI layout with Bootstrap/Tailwind## *
